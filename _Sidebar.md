@@ -1,6 +1,7 @@
 * [ImgToShader](https://github.com/Non0reo/ImgToShader/wiki)
     * Use the tool
         * Modify default loading screen
+        * Modify export properties
 
     * Add image
         * Modify its properties
