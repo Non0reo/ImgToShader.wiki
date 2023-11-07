@@ -18,3 +18,18 @@ Minecraft has this option call Monochrome screen which make the loading screen b
 
 ### Preview logo size
 For preview purpose only. Default on 'Auto'. Recommended to not be changed.
+
+## Modify export properties
+
+### Resource pack name
+The name the resources pack will have when downloaded
+
+### Pack Version
+The version number in the pack.mcmeta
+
+### Export Render
+Can be set on case or segments
+* Case : Will assign a color for each pixel individually
+* Segments : Will make the longest horizontal line with a certain color
+
+You should use the Segment method to have a lighter pack that can be loaded in the game. Although, if you have a lot of color on your render, you may want to use the Case method 
