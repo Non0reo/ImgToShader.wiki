@@ -3,7 +3,7 @@
         * Modify default loading screen
         * Modify export properties
 
-    * Add image
+    * Add an image
         * Modify its properties
         * Images priorities
 
