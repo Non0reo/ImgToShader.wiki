@@ -15,3 +15,6 @@ By default, the size of the canvas is automatically set to a 16:9 aspect ratio. 
 
 To modify a element color, click on the corresponding color square. Default color are available but you can set your own.
 Minecraft has this option call Monochrome screen which make the loading screen background black. The 'Enable monochrome compatibility' allows apply the color modification (made with the background color picker or when an image has been uploaded). Even though this option can make your resource pack accessible for the most people, there is one known drawback: the option affect other elements like the sky glass or some gui elements.
+
+### Preview logo size
+For preview purpose only. Default on 'Auto'. Recommended to not be changed.
