@@ -25,11 +25,11 @@ For preview purpose only. Default on 'Auto'. Recommended to not be changed.
 The name the resources pack will have when downloaded
 
 ### Pack Version
-The version number in the pack.mcmeta
+The version number in the `pack.mcmeta`
 
 ### Export Render
 Can be set on case or segments
-* Case : Will assign a color for each pixel individually
-* Segments : Will make the longest horizontal line with a certain color
+* Case: Will assign a color for each pixel individually _(Good when rendering details)_
+* Zones: Will make the longest horizontal line with a certain color _(Good for small images, logo. Work also with bigger images)_
 
-You should use the Segment method to have a lighter pack that can be loaded in the game. Although, if you have a lot of color on your render, you may want to use the Case method 
+Both methods have their advantages and drawbacks. Try to keep the Case Count as low as possible (Note that even if the case count with the Zone method is way lower than the case method, the resources pack will take more time to load). You should use the Segment method when you have a logo or an image with few colors in it. Although, if you have lots of colors or details in your render, you may want to use the Case method 
