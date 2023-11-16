@@ -14,3 +14,11 @@ Use the `Width` and `Height` parameters to change the image size. By default the
 
 ### Rotation
 Use the `Rotation` parameter to change the image rotation
+
+## Images Priorities
+
+![image](https://github.com/Non0reo/ImgToShader/assets/70480609/84543577-ff48-433e-838c-ed1ba109b7f0)
+
+On this picture, you can see images that have been uploaded. They are rendered on the screen in bottom to top order (the river image is the first to be rendered). Arrows on the right can move images in the stack
+To disable an image you can uncheck the button next to the image (like the potato).
+You can delete or duplicate an image using the trash and duplicate buttons.
