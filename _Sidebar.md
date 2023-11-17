@@ -10,7 +10,7 @@
     * Rendering properties
         * Compression method
         * Render resolution
-        * Shader algorithm (soon)
+        * Render Method
 
     * Generate
         * Preview windows
