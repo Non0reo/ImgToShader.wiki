@@ -38,7 +38,7 @@ There are two different method:
 
 Each Render Methods have their advantages and drawbacks, but it really depends of you use case, who will use the resources pack and mostly on what is drawn on the screen
 
-To know what method to use, read the [Render Resolution paragraph](https://github.com/Non0reo/ImgToShader/wiki).
+To know what method to use, read the [Render Resolution paragraph](https://github.com/Non0reo/ImgToShader/wiki/Rendering-properties#render-resolution).
 Try to tweak the values untill you have a satisfying image and a low Case Count number.
 
 More informations:<br>
