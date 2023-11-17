@@ -26,4 +26,21 @@ The images represent the same render but with the Render Resolution respectively
 * For the Case Render Method, adding more pixel will significantly increase the number of tests in the shader, therefore making the shader heavier.
 * For the Conditional Zone Render Method, adding more pixel will not necessarily add more tests if it's a render with few color, a pixel art or a logo. Note that if it is already a pixel art, feel free to set the Render Resolution to 100 as it will not change the size of the shader
 
+## Render Method
 
+As the Render Method is applied when the shader is generated, this parameter is located under the **Shader Config** section, on the left.
+The Render Method parameter tell the shader how to store the pixels 
+
+There are two different method:
+
+* Case: Store for each pixel an associated color
+* Conditional Zone: Try to find the best rectangular zone for same-color pixels.
+
+Each Render Methods have their advantages and drawbacks, but it really depends of you use case, who will use the resources pack and mostly on what is drawn on the screen
+
+To know what method to use, read the Render Resolution method.
+Try to tweak the values untill you have a satisfying image and a low Case Count number.
+
+More informations:
+The case method is quicker to load but is heavier to compile for your CPU as one pixel as always one color associated using a _switch_ statement (no optimisation).
+The zone method can be longer to load as the shader needs to first run the code before displaying it. And because this method uses a lot of _if_ statements, what's is why it's taking longer.
