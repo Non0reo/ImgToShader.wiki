@@ -11,3 +11,7 @@ If the generated shader does not load, it's maybe because:
 ## Pixels are distorted
 
 For now, the pixels on the preview screen are on se same place on the game window. If the game window is not the same size as the preview window, it will result in the pixels being distorted and squished 
+
+## Anything Else?
+
+If you have any feedback or Issues with the tool, please open a [Ticket](https://github.com/Non0reo/ImgToShader/issues)
