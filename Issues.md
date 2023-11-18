@@ -1,0 +1,9 @@
+# Issues
+
+## Shader does not load
+
+If the generated shader does not load, it's maybe because:
+
+1. The pack is too heavy! You must regenerate the pack to make it lighter and less detailed. I recommend to have less than 6000 case count (This value is probably different for you).
+2. The pack has been incorrectly generated! Try to see if every values are correct and check the pack version to see if it's correctly matching.
+3. The tool is broken 😮? Oh no, I poorly did my job! Don't hesitate to open a [Ticket](https://github.com/Non0reo/ImgToShader/issues) if you encounter any errors that you may have found!
