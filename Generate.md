@@ -27,7 +27,6 @@ You can modify the pack version by changing the number below.<br><br>
 
 Each time you generate the shader, it creates the resources pack too.
 * Note that you must regenerate the pack **each time you make any modifications !**
-<br>
 
 You can download the pack by clicking on the big shiny green button.<br>
 
