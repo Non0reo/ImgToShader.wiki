@@ -23,7 +23,7 @@ The Logo Size parameter will change the size of the logo **only on the preview s
 ## Download Resources Pack
 
 You can modify the pack name by changing the text in the first text box.<br>
-You can modify the pack version by changing the number below.<br><br>
+You can modify the pack version by changing the number below.<br>
 
 Each time you generate the shader, it creates the resources pack too.
 * Note that you must regenerate the pack **each time you make any modifications !**
