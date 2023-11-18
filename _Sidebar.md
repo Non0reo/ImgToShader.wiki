@@ -16,7 +16,7 @@
         * Preview windows
         * Download Resource Pack
 
-* Issues
-    * Shader does not load
-    * Pixels are distorted
-    * Anything else?
+* [Issues](https://github.com/Non0reo/ImgToShader/wiki/Issues#issues)
+    * [Shader does not load](https://github.com/Non0reo/ImgToShader/wiki/Issues#shader-does-not-load)
+    * [Pixels are distorted](https://github.com/Non0reo/ImgToShader/wiki/Issues#pixels-are-distorted)
+    * [Anything else?](https://github.com/Non0reo/ImgToShader/wiki/Issues#anything-else)
