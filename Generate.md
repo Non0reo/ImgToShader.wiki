@@ -12,10 +12,10 @@ Use the `Width` and `Height` parameters to resize the canvas. By default, a box 
 
 ### Change Elements Color
 
-Use the color picker to change the color of the corresponding elements.
+Use the color picker to change the color of the corresponding elements.<br>
 The `Enable Monochome Screen Compatibility` allows the shader to work even when the Monochrome Screen accessibility is checked in-game. This setting may break certain parts of the game that are black, like black stripes when looking through a spyglass.
 
 ### Logo Size (Preview)
 
-By default set on `Auto Size`
+By default set on `Auto Size`.<br>
 The Logo Size parameter will change the size of the logo **only on the preview screen**
