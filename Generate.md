@@ -19,3 +19,16 @@ The `Enable Monochome Screen Compatibility` allows the shader to work even when 
 
 By default set on `Auto Size`.<br>
 The Logo Size parameter will change the size of the logo **only on the preview screen**
+
+## Download Resources Pack
+
+You can modify the pack name by changing the text in the first text box.<br>
+You can modify the pack version by changing the number below.<br><br>
+
+Each time you generate the shader, it creates the resources pack too.
+* Note that you must regenerate the pack **each time you make any modifications !**
+<br>
+
+You can download the pack by clicking on the big shiny green button.<br>
+
+Tips: The *Case Count* is an important value. Try to keep it as low as possible.
