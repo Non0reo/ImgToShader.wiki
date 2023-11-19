@@ -1,5 +1,3 @@
-# Rendering Properties
-
 Render Properties is a category to control how the image will be compressed and altered. These options have an massive impact on the shader size. Small computer or old graphic card may need low settings. I recommend tweaking the settings as much as possible to have a good render as well as low value (even more if you are a mapmaker and need this pack to be light)
 
 ## Compression method
