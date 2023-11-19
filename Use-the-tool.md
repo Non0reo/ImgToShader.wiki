@@ -1,5 +1,3 @@
-# Use the tool
-
 This generator is very easy to take in hands, especially for basic actions like modifying the color of elements
 
 ## Modify default loading screen
