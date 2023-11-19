@@ -1,5 +1,3 @@
-# Generate
-
 ## Preview Window
 
 The preview window is the zone where you can visualize how the loading background will look in game. The preview window uses HTML Canvas API.
