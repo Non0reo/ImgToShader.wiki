@@ -22,7 +22,7 @@ For preview purpose only. Default on 'Auto'. Recommended to not be changed.
 ## Modify export properties
 
 ### Resource pack name
-The name the resources pack will have when downloaded
+The name the resource pack will have when downloaded
 
 ### Pack Version
 The version number in the `pack.mcmeta`
@@ -32,4 +32,4 @@ Can be set on case or segments
 * Case: Will assign a color for each pixel individually _(Good when rendering details)_
 * Zones: Will make the longest horizontal line with a certain color _(Good for small images, logo. Work also with bigger images)_
 
-Both methods have their advantages and drawbacks. Try to keep the Case Count as low as possible (Note that even if the case count with the Zone method is way lower than the case method, the resources pack will take more time to load). You should use the Segment method when you have a logo or an image with few colors in it. Although, if you have lots of colors or details in your render, you may want to use the Case method 
+Both methods have their advantages and drawbacks. Try to keep the Case Count as low as possible (Note that even if the case count with the Zone method is way lower than the case method, the resource pack will take more time to load). You should use the Segment method when you have a logo or an image with few colors in it. Although, if you have lots of colors or details in your render, you may want to use the Case method 
