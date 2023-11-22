@@ -12,7 +12,9 @@ By default, the size of the canvas is automatically set to a 16:9 aspect ratio. 
 ### Elements color
 
 To modify a element color, click on the corresponding color square. Default color are available but you can set your own.
-Minecraft has this option call Monochrome screen which make the loading screen background black. The 'Enable monochrome compatibility' allows apply the color modification (made with the background color picker or when an image has been uploaded). Even though this option can make your resource pack accessible for the most people, there is one known drawback: the option affect other elements like the sky glass or some gui elements.
+Minecraft has this option call _Monochrome Logo_ which make the loading screen background black. The `Enable monochrome compatibility` allows apply the color modification (made with the background color picker or when an image has been uploaded). Even though this option can make your resource pack accessible for the most people, there is one known drawback: the option affect other elements like the sky glass or some gui elements.
+
+* **IMPORTANT: Minecraft does not just render the logo on top of everything else, but instead multiply the logo color with what is behind. That's why the desired color may seems off. If you want a more accurate color, I recommend for now to modify yourself the logo and import it as an image. Click [here](https://raw.githubusercontent.com/Non0reo/ImgToShader/master/assets/img/mojangstudios.png) to get the Mojang Logo.**
 
 ### Preview logo size
 For preview purpose only. Default on 'Auto'. Recommended to not be changed.
